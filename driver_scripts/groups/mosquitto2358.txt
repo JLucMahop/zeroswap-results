@@ -1,0 +1,108 @@
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300  
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="injection"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="mosquitto1"
+export BENCH_CLI="killall mosquitto;pushd /mnt/vdb/mosquitto/src;nohup ./mosquitto -c ../mosquitto.conf &;sleep 20;pushd /mnt/vdb/kilian;nohup ./mosquitto_injector > /root/logs/bench.log &"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=1073741824
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="injection"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="mosquitto2"
+export BENCH_CLI="killall mosquitto;pushd /mnt/vdb/mosquitto/src;nohup ./mosquitto -c ../mosquitto.conf &;sleep 20;pushd /mnt/vdb/kilian;nohup ./mosquitto_injector > /root/logs/bench.log &"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=2147483648
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="injection"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="mosquitto3"
+export BENCH_CLI="killall mosquitto;pushd /mnt/vdb/mosquitto/src;nohup ./mosquitto -c ../mosquitto.conf &;sleep 20;pushd /mnt/vdb/kilian;nohup ./mosquitto_injector > /root/logs/bench.log &"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=3221225472
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="injection"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="mosquitto4"
+export BENCH_CLI="killall mosquitto;pushd /mnt/vdb/mosquitto/src;nohup ./mosquitto -c ../mosquitto.conf &;sleep 20;pushd /mnt/vdb/kilian;nohup ./mosquitto_injector > /root/logs/bench.log &"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=4294967296
+
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="injection"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="mosquitto5"
+export BENCH_CLI="killall mosquitto;pushd /mnt/vdb/mosquitto/src;nohup ./mosquitto -c ../mosquitto.conf &;sleep 20;pushd /mnt/vdb/kilian;nohup ./mosquitto_injector > /root/logs/bench.log &"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=5368709120
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="injection"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="mosquitto6"
+export BENCH_CLI="killall mosquitto;pushd /mnt/vdb/mosquitto/src;nohup ./mosquitto -c ../mosquitto.conf &;sleep 20;pushd /mnt/vdb/kilian;nohup ./mosquitto_injector > /root/logs/bench.log &"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=63988301824

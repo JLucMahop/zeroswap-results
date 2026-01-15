@@ -1,0 +1,7 @@
+cg.C.x 879
+bt.C.x 684
+mg.C.x 3412
+lu.C.x 554
+sp.C.x 717
+ua.C.x 474
+ft.C.x 5200

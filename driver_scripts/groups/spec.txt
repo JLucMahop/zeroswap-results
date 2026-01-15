@@ -1,0 +1,107 @@
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=9437184000
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="c220g2-011325.wisc.cloudlab.us"
+export PROC1_MEM=8600
+export PROC1_CLI="/root/app 8600"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="runcpu finished"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="perlbench"
+export BENCH_CLI="cd /mnt/vdb/spec2017 && source shrc && runcpu --config=myconfig --action=onlyrun --tune=base 500.perlbench_r"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=2147483648
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=9437184000
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="c220g2-011325.wisc.cloudlab.us"
+export PROC1_MEM=8600
+export PROC1_CLI="/root/app 8600"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="runcpu finished"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="520.omnetpp_r"
+export BENCH_CLI="cd /mnt/vdb/spec2017 && source shrc && runcpu --config=myconfig --action=onlyrun --tune=base 520.omnetpp_r"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=2147483648
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=9437184000
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="c220g2-011325.wisc.cloudlab.us"
+export PROC1_MEM=8600
+export PROC1_CLI="/root/app 8600"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="runcpu finished"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="541.leela_r"
+export BENCH_CLI="cd /mnt/vdb/spec2017 && source shrc && runcpu --config=myconfig --action=onlyrun --tune=base 541.leela_r"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=2147483648
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=9437184000
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="c220g2-011325.wisc.cloudlab.us"
+export PROC1_MEM=8600
+export PROC1_CLI="/root/app 8600"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="runcpu finished"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="557.xz_r"
+export BENCH_CLI="cd /mnt/vdb/spec2017 && source shrc && runcpu --config=myconfig --action=onlyrun --tune=base 557.xz_r"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=2147483648
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=9437184000
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="c220g2-011325.wisc.cloudlab.us"
+export PROC1_MEM=8600
+export PROC1_CLI="/root/app 8600"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="runcpu finished"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="505.mcf_r"
+export BENCH_CLI="cd /mnt/vdb/spec2017 && source shrc && runcpu --config=myconfig --action=onlyrun --tune=base 505.mcf_r"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=2147483648
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=9437184000
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="c220g2-011325.wisc.cloudlab.us"
+export PROC1_MEM=8600
+export PROC1_CLI="/root/app 8600"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="runcpu finished"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 19"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="519.lbm_r"
+export BENCH_CLI="cd /mnt/vdb/spec2017 && source shrc && runcpu --config=myconfig --action=onlyrun --tune=base 519.lbm_r"
+export FC_VM_USER="mahopmaj"
+export MOSQUITTO_MAX=2147483648

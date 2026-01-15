@@ -1,0 +1,28 @@
+"Dstat 0.8.0 CSV output"
+"Author:","Dag Wieers <dag@wieers.com>",,,,"URL:","http://dag.wieers.com/home-made/dstat/"
+"Host:","node0.zeroswap.usm-pg0.wisc.cloudlab.us",,,,"User:","mahopmaj"
+"Cmdline:","dstat -Tn --output net_stat.csv 1",,,,"Date:","22 Sep 2025 06:15:43 CDT"
+"epoch","net/total",
+"epoch","recv","send"
+1758539743.848,0,0
+1758539744.849,4992,2133
+1758539745.849,4746,2584
+1758539746.849,4386,2144
+1758539747.849,4806,2184
+1758539748.849,4086,2270
+1758539749.849,5106,2232
+1758539750.849,3920,2330
+
+
+"Host:","node0.zeroswap.usm-pg0.wisc.cloudlab.us",,,,"User:","mahopmaj"
+"Cmdline:","dstat -TdD sdc --output net_stat.csv 1",,,,"Date:","22 Sep 2025 06:19:42 CDT"
+"epoch","dsk/sdc",
+"epoch","read","writ"
+1758539982.241,18.284,0
+1758539983.242,0,0
+1758539984.242,0,0
+1758539985.242,0,0
+1758539986.242,0,0
+1758539987.242,0,0
+1758539988.242,0,0
+1758539989.242,0,0

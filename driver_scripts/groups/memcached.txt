@@ -1,0 +1,101 @@
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="Return=OK"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 18"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="10%"
+export BENCH_CLI="sudo memcached -l 127.0.0.1 -p 11111 -U 0 -m 1024 -d -u memcache;pushd YCSB; ./bin/ycsb load memcached -s -P workloads/workloada   -p \"memcached.hosts=127.0.0.1:11111\"   -p \"recordcount=1000000\"   -p \"fieldlength=1024\""
+export FC_VM_USER="mahopmaj"
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="Return=OK"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 18"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="20%"
+export BENCH_CLI="sudo memcached -l 127.0.0.1 -p 11111 -U 0 -m 2048 -d -u memcache;pushd YCSB; ./bin/ycsb load memcached -s -P workloads/workloadb   -p \"memcached.hosts=127.0.0.1:11111\"    -p \"recordcount=2000000\"   -p \"fieldlength=1024\""
+export FC_VM_USER="mahopmaj"
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="Return=OK"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 18"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="30%"
+export BENCH_CLI="sudo memcached -l 127.0.0.1 -p 11111 -U 0 -m 3072 -d -u memcache;pushd YCSB; ./bin/ycsb load memcached -s -P workloads/workloadc   -p \"memcached.hosts=127.0.0.1:11111\"   -p \"recordcount=3000000\"   -p \"fieldlength=1024\""
+export FC_VM_USER="mahopmaj"
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="Return=OK"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 18"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="40%"
+export BENCH_CLI="sudo memcached -l 127.0.0.1 -p 11111 -U 0 -m 4096 -d -u memcache;pushd YCSB; ./bin/ycsb load memcached -s -P workloads/workloadd   -p \"memcached.hosts=127.0.0.1:11111\"    -p \"recordcount=4000000\"   -p \"fieldlength=1024\""
+export FC_VM_USER="mahopmaj"
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="Return=OK"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 18"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="50%"
+export BENCH_CLI="sudo memcached -l 127.0.0.1 -p 11111 -U 0 -m 5120 -d -u memcache;pushd YCSB; ./bin/ycsb load memcached -s -P workloads/workloadc   -p \"memcached.hosts=127.0.0.1:11111\"   -p \"recordcount=3000000\"   -p \"fieldlength=1024\""
+export FC_VM_USER="mahopmaj"
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=8300
+export PROC1_CLI="/root/app 8300"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="Return=OK"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 18"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=19
+export BENCH_NAME="60%"
+export BENCH_CLI="sudo memcached -l 127.0.0.1 -p 11111 -U 0 -m 6144 -d -u memcache;pushd YCSB; ./bin/ycsb load memcached -s -P workloads/workloadc   -p \"memcached.hosts=127.0.0.1:11111\"   -p \"recordcount=3000000\"   -p \"fieldlength=1024\""
+export FC_VM_USER="mahopmaj"

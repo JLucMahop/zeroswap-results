@@ -1,0 +1,8 @@
+cg.C.x 860
+bt.C.x 600
+mg.C.x 3300
+lu.C.x 500
+sp.C.x 650
+ua.C.x 490
+ft.C.x 5100
+is.C.x 900

@@ -1,0 +1,6 @@
+"Dstat 0.8.0 CSV output"
+"Author:","Dag Wieers <dag@wieers.com>",,,,"URL:","http://dag.wieers.com/home-made/dstat/"
+"Host:","node0.backup-zeroswap.usm-pg0.wisc.cloudlab.us",,,,"User:","mahopmaj"
+"Cmdline:","dstat -TdD /dev/sdc --output hoho 1",,,,"Date:","23 Nov 2025 14:02:25 CST"
+"epoch","dsk/sdc",
+"epoch","read","writ"

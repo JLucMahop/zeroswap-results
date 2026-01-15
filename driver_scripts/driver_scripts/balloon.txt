@@ -1,0 +1,50 @@
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=5144
+export PROC1_CLI="/root/app 6144"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="NPB Development Team"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 14"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=14
+export BENCH_NAME="is.C.x"
+export BENCH_CLI="/root/NPB3.4.2/NPB3.4-OMP/bin/is.C.x"
+export FC_VM_USER="mahopmaj"
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=5144
+export PROC1_CLI="/root/app 6144"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="NPB Development Team"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 14"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=14
+export BENCH_NAME="cg.C.x"
+export BENCH_CLI="/root/NPB3.4.2/NPB3.4-OMP/bin/cg.C.x"
+export FC_VM_USER="mahopmaj"
+
+## New Setup.
+export HOST_CGROUP_SIZE=21474836480
+export GUEST_CGROUP_SIZE=10589934592
+export FIRECRACKER_VM="root@192.168.0.2"
+export REMOTE_DISK_HOST="er021.utah.cloudlab.us"
+export PROC1_MEM=5144
+export PROC1_CLI="/root/app 6144"
+export PROC1_NAME="app"
+export METRIC_APP_NAME="bpftrace"
+export CHECKOUT_MSG="NPB Development Team"
+export HOST_DISTURBER_CLI="/mnt/sdb/vm/app_host 14"
+export HOST_DISTURBER_NAME="app_host"
+export HOST_DISTURBER_SIZE=14
+export BENCH_NAME="mg.C.x"
+export BENCH_CLI="/root/NPB3.4.2/NPB3.4-OMP/bin/mg.C.x"
+export FC_VM_USER="mahopmaj"
